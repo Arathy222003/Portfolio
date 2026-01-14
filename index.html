@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio-Arathy</title>
+    <!-- css linking -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- font awsome linking -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- google fonts linking -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Dancing+Script:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Libertinus+Mono&family=Manufacturing+Consent&display=swap"
+        rel="stylesheet">
+    <!-- animate css linking- for loading time animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <!-- aos linking - for scrolling animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- boxIcons linking -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!--bootstrap cdn-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+
+</head>
+
+<body>
+    <div id="container">
+        <nav>
+            <!-- logo image -->
+            
+        
+        <a class="navbar-brand text-bold " href="#">
+        <img src="https://i.pinimg.com/736x/72/3d/da/723dda1879c5a3c2171992e69d810d7e.jpg" alt="" height="70px">
+        Arathy S</a>
+        
+            <!-- navbar collapsing for making it responsive -->
+            <input type="checkbox" id="check">
+            <label for="check" class="icons">
+                <!-- menuIcon -->
+                <i class='bx bx-menu' id="menuIcon"></i>
+                <!-- closeIcon -->
+                <i class='bx bx-x' id="closeIcon"></i>
+
+            </label>
+            <!-- navbar items -->
+            <ul class="nav-list">
+                <li class="list-items"><a href="#home" class="list-data">HOME</a></li>
+                <li class="list-items"><a href="#about" class="list-data">ABOUT ME</a></li>
+                <li class="list-items"><a href="#projects" class="list-data">PROJECTS</a></li>
+                <li class="list-items"><a href="#skills" class="list-data">SKILLS</a></li>
+                <li class="list-items"><a href="#education-experience" class="list-data">EDUCATION</a></li>
+                <li class="list-items"><a href="#education-experience" class="list-data">EXPERIENCE</a></li>
+                <li class="list-items"><a href="#contacts" class="list-data">CONTACT</a></li>
+            </ul>
+
+        </nav>
+        <!-- home section -->
+        <section id="home">
+            <!-- home contents -->
+            <div class="home-text">
+                <h1 id="heading">ARATHY S</h1>
+                <h2 id="subhead"><span id="heading-sub">ME(A)RN FULL-STACK <br>DEVELOPER</h2> </span>
+                <a id="download" href="./ARATHYS_RESUME.pdf" target="_blank">download CV</a>
+            </div>
+            <!-- home image -->
+            <div class="home-img">
+                <img id="img-home" src="https://www.shutterstock.com/image-photo/happy-young-smiling-confident-professional-600nw-2286784643.jpg" alt="gramika image">
+            </div>
+        </section>
+        <!-- about section -->
+        <section id="about">
+            <div class="head">
+                <h1 class="main-headings">ABOUT ME</h1>
+            </div>
+            <div class="about-body">
+                <div class="about-img" data-aos="fade-right">
+                    <img src="https://i.pinimg.com/1200x/fc/30/84/fc30841e76f9bf6230bf3d911f15124b.jpg" alt="about image" height="450px">
+                </div>
+                <div class="about-content">
+                    <p id="about-paragraph" data-aos="fade-left">Hi, I'm ARATHY S, a B.Tech graduate in Computer
+                        Science Engineering and
+                        an
+                        aspiring MERN stack full-stack developer. I'm passionate about building responsive and
+                        user-friendly
+                        web applications and constantly working on improving my skills in modern web technologies.
+
+                        Although I'm still early in my journey, I believe in learning by doing and staying consistent. I
+                        enjoy collaborating with others and thrive in team environments, where I can grow through shared
+                        ideas and feedback.
+
+                        My goal is to become a skilled full-stack developer and contribute to real-world projects that
+                        make
+                        a positive impact.</p>
+                </div>
+            </div>
+        </section>
+        <!-- projects section -->
+        <section id="projects">
+            <!-- head class contains all the project div -->
+            <div class="head">
+                <h1 class="main-headings">PROJECTS</h1>
+            </div>
+            <div class="main-projects" data-aos="zoom-in-up">
+                <div class="project-list">
+                    <img src="https://miro.medium.com/v2/resize:fit:1018/1*iAu65xDmvpVdBJgps6EDEw.png" alt="">
+                    <h3 class="project-title">OnClick</h3>
+                    <p class="project-content">onClick is an innovative Android app that tackles food wastage and
+                        resource inequality by enabling easy donations and access to household services. It allows users
+                        to donate surplus items like food and clothing to those in need. The app also acts as a
+                        marketplace, connecting users with local professionals for services such as plumbing, electrical
+                        work, and domestic help. By bridging surplus and scarcity, onClick promotes efficient resource
+                        use and community support.
+                    </p>
+                </div>
+                <div class="project-list">
+                    <img src="https://images.pexels.com/photos/1370298/pexels-photo-1370298.jpeg?cs=srgb&dl=pexels-element-digital-1370298.jpg&fm=jpg" alt="">
+                    <h3 class="project-title">Book Record System</h3>
+                    <p class="project-content">Book Record System is a web-based application 
+                        that performs CRUD operations (Create, Read, Update, Delete) to manage book details efficiently. 
+                        It features a structured interface for adding, viewing, editing, and deleting records with real-time updates. 
+                        This project enhanced my skills in data handling,
+                         CRUD functionality, and building practical database-driven web applications.
+
+                    </p>
+                </div>
+                <div class="project-list">
+                    <img src="https://mir-s3-cdn-cf.behance.net/projects/404/4d2204199733791.Y3JvcCwxNjE2LDEyNjQsMCww.png" alt="">
+                    <h3 class="project-title">My portfolio</h3>
+                    <p class="project-content">
+                        This portfolio is a personal web-based showcase of my projects, skills, and achievements in
+                        software development and design. It features an intuitive layout, responsive design, and
+                        highlights key projects with detailed descriptions and visuals. Built using HTML and CSS
+                        the portfolio demonstrates my front-end development capabilities and design sense.
+                        It serves as a dynamic and professional platform to present my work to potential collaborators,
+                        recruiters, and clients.
+
+                    </p>
+                </div>
+                <div class="project-list">
+                    <img src="https://play-lh.googleusercontent.com/fs4b_PJqDHXdUyLeP61GiK4jAkFNyz3ffpzIBpvXCV4B4DkcPKLniYNvQxOmKzHKVKk=w3840-h2160-rw" alt="">
+                    <h3 class="project-title">MakeMyTrip</h3>
+                    <p class="project-content"> MakeMyTrip Clone offers seamless travel booking with flights, hotels, buses, and holiday packages. Designed for convenience, it provides exclusive deals, easy navigation, and a secure booking experience. Travelers can explore destinations, compare prices, and plan hassle-free trips. A user-friendly platform ensuring comfort, affordability, and reliability for every journey.
+                    </p>
+                </div>
+                <div class="project-list">
+                    <img src="https://www.madrasmusings.com/wp-content/uploads/2024/06/Main-Building-of-Loyola-College.jpg" alt="">
+                    <h3 class="project-title">College Admission Form</h3>
+                    <p class="project-content"> College Admission Form is a responsive web-based form 
+                        designed to collect and manage student admission details efficiently. It features a well-structured layout,
+                         form validation, and a user-friendly interface to ensure accurate data entry. This project strengthened my skills in form design, 
+                        responsiveness, input handling, and creating clean, functional front-end components.
+                    </p>
+                </div>
+                <div class="project-list">
+                    <img src="https://credencehospital.com/wp-content/uploads/2019/07/appointment_image.png" alt="">
+                    <h3 class="project-title">Hospital appointment</h3>
+                    <p class="project-content">Hospital Appointment is a responsive hospital appointment booking website designed with a clean and user-friendly interface. It features patient registration, doctor listings, appointment scheduling, and status tracking to ensure smooth
+                         interaction between patients and healthcare providers. This project enhanced
+                          my skills in front-end design, responsiveness, UI structuring, and building practical
+                           healthcare-based web solutions.
+                    </p>
+                </div>
+               
+
+
+            </div>
+        </section>
+        <!-- skills section -->
+        <section id="skills">
+            <div class="head">
+                <h1 class="main-headings">SKILLS</h1>
+            </div>
+            <!-- for applying grid -->
+            <div class="skills-main">
+                <div class="skill-list" data-aos="fade-down">
+                    <i class="fa-brands fa-html5 skill-icon" style="color: #d04949;"></i>
+                    <h4 class="skill-head">HTML</h4>
+                    <!--<p class="percentage">99%</p>
+                    <div class="basebar"></div>
+                    <div class="basebar html-bar"></div> -->
+                </div>
+                <div class="skill-list" data-aos="fade-down">
+                    <i class="fa-brands fa-css3-alt  skill-icon" style="color: #07369b;"></i>
+                    <h4 class="skill-head">CSS</h4>
+                </div>
+                <div class="skill-list" data-aos="fade-down">
+                    <i class="fa-brands fa-js skill-icon" style="color: #a2dd3d;"></i>
+                    <h4 class="skill-head">JAVASCRIPT</h4>
+                </div>
+                <div class="skill-list" data-aos="fade-down">
+                    <i class="fa-brands fa-react skill-icon" style="color: #49a1d0;"></i>
+                    <h4 class="skill-head">REACT</h4>
+                </div>
+                <div class="skill-list" data-aos="fade-up">
+                    <i class="fa-brands fa-angular skill-icon" style="color: #d04949;"></i>
+                    <h4 class="skill-head">C-PROGRAMMING</h4>
+                </div>
+                <div class="skill-list" data-aos="fade-up">
+                    <i class="fa-brands fa-node skill-icon" style="color: #105019;"></i>
+                    <h4 class="skill-head">NODE.js</h4>
+                </div>
+                <div class="skill-list" data-aos="fade-up">
+                    <i class="fa-brands fa-java skill-icon" style="color: #0a3349;"></i>
+                    <h4 class="skill-head">SQL</h4>
+                </div>
+                <div class="skill-list" data-aos="fade-up">
+                    <i class="fa-brands fa-python skill-icon" style="color: #0a3349;"></i>
+                    <h4 class="skill-head">PYTHON</h4>
+                </div>
+            </div>
+        </section>
+        <!-- education and experience section -->
+        <section id="education-experience">
+            <div class="head">
+                <h1 class="main-headings">EDUCATION & EXPERIENCE</h1>
+            </div>
+            <div class="edu-exp">
+                <div class="edu-and-exp" id="edu">
+                    <h3 class="edu-exp-head">EDUCATION</h3>
+                    <ul>
+                        <li class="e-list">B tech in CSE from SCT College of Engineering,Trivandrum(2025)</li>
+                        <li class="e-list">Completed higher secondary education from St.Mrry's Higher Secondary
+                            school(2021)</li>
+                        <li class="e-list">Completed sslc from St.Marry's Higher Secondary school,(2019)</li>
+                    </ul>
+                </div>
+                <div class="edu-and-exp" id="exp">
+                    <h3 class="edu-exp-head">EXPERIENCE & CERTIFICATES</h3>
+                    <ul>
+                        <li class="e-list">Course on ME(A)RN STACK development from luminar technolab</li>
+                        <li class="e-list">Attended Workshop on cloud computing by NIT calicut</li>
+                        <li class="e-list">Completed Internship in java programming at Techmagi
+                            Pvt Ltd</li>
+                        <li class="e-list">Attended Workshop on corporate training by NIT calicut</li>
+
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+
+
+        
+        <!-- contacts section -->
+        <section id="contacts">
+            <div class="head">
+                <h1 class="main-headings">CONTACT</h1>
+            </div>
+            <section id="contact" class="contact">
+        <div class="container">
+            
+            <form>
+                <input type="text" placeholder="Your Name" required/>
+                <input type="email" placeholder="Your Email" required/>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+            <div class="contact-icons">
+                <i class="fa-solid fa-envelope icon"></i><span id="mail">arathys@gmail.com</span></i>
+            </div>
+            <div class="contact-icons">
+                <div class="each-contact-icon">
+                    <a href="" target="_blank"><i class="fa-brands fa-linkedin icon"
+                            style="color: #1e5cc8;"></i></a>
+                </div>
+                <div class="each-contact-icon">
+                    <a href="" target="_blank"><i class="fa-brands fa-github icon"
+                            style="color: black;"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- footer -->
+        <footer>
+            <p id="footer-text">&copy;arathysportfolio- june 2025 &reg; All Rights Reserved</p>
+            <!-- arrow -->
+            <div class="each-contact-icon home-arrow">
+                <a href="#home"><i class="fa-solid fa-angle-up icon"></i></a>
+            </div>
+        </footer>
+    </div>
+</body>
+<!-- aos scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init();
+</script>
+
+</html>
